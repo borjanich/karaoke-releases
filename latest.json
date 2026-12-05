@@ -1,0 +1,17 @@
+{
+ "version": "0.9.130",
+ "notes": "Admin page: open / close karaoke button next to the lock buttons",
+ "files": [
+  {
+   "name": "karaoke.exe",
+   "sha256": "eb4fc0845e662a85c5c80efb28fd5816503d207537676afba994df74d89075b3",
+   "size": 29401088
+  },
+  {
+   "name": "karaoke-bar.zip",
+   "sha256": "46a003a29e6acb191c61a071f40aaff11cf73ac83a42b53731258013cb6a16d5",
+   "size": 11928277
+  }
+ ],
+ "sig": "yyiEYzmJXIjPI18yObi68f6BslSECZJa/hRcUEAqCi8MLxY9vIHiQ8Dd3r3vPZ45p2gkkg9iCc9CyWJN8BF9DA=="
+}
