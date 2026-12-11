@@ -1,0 +1,12 @@
+{
+ "version": "0.9.157",
+ "notes": "Songs without synced lyrics now show the real text (plain or cover lyrics) timed by voice; steadier reconnect after an update on slow internet",
+ "files": [
+  {
+   "name": "Karaoke-setup.exe",
+   "sha256": "7d7481539d2056731753aa76434b3c3459d87d79f27c3bebcfdc63ffbb03c07f",
+   "size": 30100992
+  }
+ ],
+ "sig": "8vHEJToqwEZ0DAscVJHEKM7A1uzQ/dxF+R7AJWV7JSu3Qtnw11LhbvvwXXuLo45RG1NwkzLSt3AraNDeTVsmBg=="
+}
