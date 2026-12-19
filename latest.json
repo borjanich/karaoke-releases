@@ -1,0 +1,12 @@
+{
+ "version": "0.9.167",
+ "notes": "Announcements work with ad blockers (pictures, editor and saving were blocked), no flash of the announcements section for the manager",
+ "files": [
+  {
+   "name": "Karaoke-setup.exe",
+   "sha256": "713d1acc5cc5c5fd21dcbf2fedb6d72f387a4f1b0700758809d5ffd23f7c58ae",
+   "size": 30378496
+  }
+ ],
+ "sig": "euEE/VSYAkI0MmvjYPKuFizBg9EP0aQYdRfu+vJfv9WLXVs8ZhTRlzy1h/i/z6OwVyrIMYIbnopuv3m8gmAYDg=="
+}
